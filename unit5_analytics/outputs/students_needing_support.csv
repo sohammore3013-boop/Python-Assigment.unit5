@@ -1,0 +1,42 @@
+student_id,name,department,semester,average,attendance_pct,reason
+1071,Arjun Joshi,ECE,3,44.76,66.67,low marks & low attendance
+1115,Arjun Iyer,CIVIL,4,45.26,80.0,low marks
+1015,Meera Mehta,MECH,1,45.56,73.21,low marks & low attendance
+1075,Aarav Deshmukh,ECE,3,46.32,73.44,low marks & low attendance
+1013,Neha Nair,CSE,1,48.04,66.67,low marks & low attendance
+1067,Rohan Nair,CIVIL,3,48.14,57.14,low marks & low attendance
+1065,Rahul Reddy,MECH,3,51.56,63.93,low attendance
+1024,Ishaan Nair,CIVIL,1,52.4,73.77,low attendance
+1034,Meera Kulkarni,CSE,2,54.0,71.43,low attendance
+1001,Arjun Patil,CSE,1,56.12,73.02,low attendance
+1063,Aarav Iyer,ECE,3,56.68,68.85,low attendance
+1074,Pooja Deshmukh,MECH,3,57.26,69.09,low attendance
+1011,Ananya Mehta,ECE,1,58.5,71.19,low attendance
+1073,Ananya Deshmukh,CSE,3,59.2,62.3,low attendance
+1029,Arjun Sharma,CSE,1,59.38,64.06,low attendance
+1043,Aarav Iyer,ECE,2,59.86,72.13,low attendance
+1017,Kabir Patil,CIVIL,1,60.04,68.97,low attendance
+1100,Arjun Reddy,CIVIL,4,62.32,70.31,low attendance
+1060,Pooja Singh,ECE,2,62.64,73.33,low attendance
+1012,Vikram Mehta,ECE,1,62.82,70.97,low attendance
+1040,Arjun Iyer,MECH,2,63.4,71.19,low attendance
+1077,Tara Singh,CIVIL,3,64.62,73.85,low attendance
+1018,Ishaan Singh,MECH,1,64.64,72.58,low attendance
+1052,Karan Sharma,MECH,2,64.72,72.88,low attendance
+1048,Arjun Sharma,CSE,2,66.2,65.62,low attendance
+1038,Neha Singh,CIVIL,2,68.28,61.54,low attendance
+1080,Vikram Nair,CSE,3,72.96,67.8,low attendance
+1008,Aarav Deshmukh,MECH,1,73.04,73.77,low attendance
+1021,Karan Deshmukh,ECE,1,73.22,70.69,low attendance
+1119,Priya Reddy,ECE,4,74.74,70.49,low attendance
+1083,Priya Sharma,CIVIL,3,75.5,68.42,low attendance
+1046,Sneha Joshi,CSE,2,75.88,70.77,low attendance
+1031,Diya Joshi,CIVIL,2,75.88,71.88,low attendance
+1049,Kavya Nair,CSE,2,76.28,73.77,low attendance
+1092,Rahul Joshi,CSE,4,77.02,66.13,low attendance
+1096,Meera Sharma,ECE,4,77.24,72.88,low attendance
+1016,Aditya Deshmukh,ECE,1,77.6,65.0,low attendance
+1006,Sneha Reddy,CIVIL,1,77.7,72.41,low attendance
+1066,Meera Deshmukh,ECE,3,82.74,73.44,low attendance
+1106,Ananya Nair,CIVIL,4,83.82,57.38,low attendance
+1068,Pooja Sharma,CSE,3,91.44,73.02,low attendance

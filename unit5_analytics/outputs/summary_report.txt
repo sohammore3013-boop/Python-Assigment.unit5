@@ -1,0 +1,42 @@
+ACADEMIC PERFORMANCE SUMMARY
+============================================================
+- 120 students; class average 70.11, median 70.68; pass rate 95.0%.
+- Highest scorer: Diya Nair (1104) with an average of 96.9.
+- Strongest subject: English (mean 74.07); weakest: Physics (mean 64.63).
+- Best semester: 4 (avg 74.35); lowest: 1 (avg 66.83).
+- Best department: CSE (avg 73.26); lowest: MECH (avg 65.25).
+- 41 students (34%) need academic support (average < 50 or attendance < 75%).
+- Attendance and marks show a moderate positive relationship (r = 0.37).
+
+GRADE DISTRIBUTION
+grade
+A+     8
+A     19
+B     36
+C     30
+D     21
+F      6
+
+SUBJECT SUMMARY
+                   mean  median    std   min    max
+English           74.07   74.85  14.03  33.5  100.0
+Computer_Science  72.33   71.55  13.99  36.7  100.0
+Chemistry         71.60   72.75  14.37  40.2  100.0
+Maths             67.93   66.75  13.72  33.2  100.0
+Physics           64.63   64.75  12.41  26.4   94.5
+
+SEMESTER PERFORMANCE
+          students  average  attendance
+semester                               
+1               30    66.83       78.88
+2               30    70.55       80.34
+3               30    68.71       76.50
+4               30    74.35       79.93
+
+TOP 5 STUDENTS
+ student_id           name department  semester  average grade
+       1104      Diya Nair        ECE         4    96.90    A+
+       1053     Rahul Iyer        ECE         2    92.58    A+
+       1088 Meera Deshmukh      CIVIL         3    92.58    A+
+       1084 Pooja Kulkarni        ECE         3    91.74    A+
+       1068   Pooja Sharma        CSE         3    91.44    A+
